@@ -160,17 +160,14 @@ See [`docs/DEMO.md`](docs/DEMO.md) for a suggested walkthrough and [`docs/SUBMIS
 
 ## Application Screenshots
 
-### Main Chat Interface
-![Main Chat Interface](/scholarpath/docs/screenshots/home.png)
-
 ### University Recommendations
-![University Recommendations](/scholarpath/docs/screenshots/recommendations.png)
+![University Recommendations](docs/screenshots/recommendations.png)
 
 ### Additional University Recommendations
-![University Recommendations 2](/scholarpath/docs/screenshots/recommendations-2.png)
+![University Recommendations 2](docs/screenshots/recommendations-2.png)
 
 ### Scholarship Recommendations
-![Scholarship Recommendations](/scholarpath/docs/screenshots/scholarship-recommendations.png)
+![Scholarship Recommendations](docs/screenshots/scholarship-recommendations.png)
 
 ### RAG Answers with Citations
-![RAG with Citations](/scholarpath/docs/screenshots/rag-sources.png)
+![RAG with Citations](docs/screenshots/rag-sources.png)
