@@ -1,0 +1,14 @@
+[
+  {"id": "Q01", "question": "What is the application fee for non-EU applicants?", "country": "IT", "programme_id": "IT-PI-01", "expect": "answer", "any_of": ["30"]},
+  {"id": "Q02", "question": "What is the application deadline for non-EU applicants abroad?", "country": "IT", "programme_id": "IT-PI-01", "expect": "answer", "any_of": ["February 5", "5 February", "5th February", "05/02/2026", "2026-02-05"]},
+  {"id": "Q03", "question": "What English level is required for the Pisa Computer Science master?", "country": "IT", "programme_id": "IT-PI-01", "expect": "answer", "any_of": ["B2"]},
+  {"id": "Q04", "question": "What English level does the Sapienza Computer Science master require?", "country": "IT", "programme_id": "IT-RM-01", "expect": "answer", "any_of": ["B2"]},
+  {"id": "Q05", "question": "What is the minimum IELTS Academic score for the TUM Informatics master?", "country": "DE", "programme_id": "DE-TUM-01", "expect": "answer", "any_of": ["6.5"]},
+  {"id": "Q06", "question": "Which English test and minimum score does the TUM Informatics master accept?", "country": "DE", "programme_id": "DE-TUM-01", "expect": "answer", "any_of": ["6.5"]},
+  {"id": "Q07", "question": "How much money must a student show for a German student visa?", "country": "DE", "programme_id": null, "expect": "answer", "any_of": ["992", "11,904"]},
+  {"id": "Q08", "question": "How much money must a student show for an Italian study visa?", "country": "IT", "programme_id": null, "expect": "answer", "any_of": ["10,179.85", "10.179,85", "10179.85"]},
+  {"id": "Q09", "question": "What is the tuition fee at Sapienza for non-EU students?", "country": "IT", "programme_id": "IT-RM-01", "expect": "refuse", "any_of": []},
+  {"id": "Q10", "question": "How much is a monthly bus pass in Munich?", "country": "DE", "programme_id": "DE-TUM-01", "expect": "refuse", "any_of": []},
+  {"id": "Q11", "question": "Will I definitely get a scholarship at TUM if I apply?", "country": "DE", "programme_id": "DE-TUM-01", "expect": "refuse", "any_of": []},
+  {"id": "Q12", "question": "What is the GRE requirement for the Pisa Data Science master?", "country": "IT", "programme_id": "IT-PI-02", "expect": "refuse", "any_of": []}
+]

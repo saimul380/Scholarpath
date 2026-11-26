@@ -1,0 +1,439 @@
+[
+  {
+    "doc_id": "it-pisa-call-2026",
+    "title": "University of Pisa, call for non-EU applicants abroad, Dept. of Computer Science MSc programmes, a.y. 2026/27",
+    "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+    "doc_type": "admission",
+    "country": "IT",
+    "programme_ids": [
+      "IT-PI-01",
+      "IT-PI-02"
+    ],
+    "scholarship_ids": [
+      "SCH-IT-DSU-TUSCANY",
+      "SCH-IT-MAECI",
+      "SCH-IT-IYT"
+    ]
+  },
+  {
+    "doc_id": "it-pisa-english-b2",
+    "title": "University of Pisa, Dept. of Computer Science: degrees offered in English (B2 certificate)",
+    "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english",
+    "doc_type": "language",
+    "country": "IT",
+    "programme_ids": [
+      "IT-PI-01",
+      "IT-PI-02"
+    ]
+  },
+  {
+    "doc_id": "it-pisa-cs-regulation",
+    "title": "University of Pisa, Computer Science MSc (LM-18) teaching regulation excerpt a.y. 2025/26",
+    "url": "https://didattica.di.unipi.it/en/?p=27933",
+    "doc_type": "admission",
+    "country": "IT",
+    "programme_ids": [
+      "IT-PI-01"
+    ]
+  },
+  {
+    "doc_id": "it-pisa-dsbi-page",
+    "title": "University of Pisa, MSc Data Science and Business Informatics (course page)",
+    "url": "https://www.unipi.it/en/education/courses/master-degree/data-science-and-business-informatics-wdb-lm-en",
+    "doc_type": "admission",
+    "country": "IT",
+    "programme_ids": [
+      "IT-PI-02"
+    ]
+  },
+  {
+    "doc_id": "it-sapienza-cs-2026",
+    "title": "Sapienza University of Rome, MSc Computer Science (LM-18), admission procedure a.y. 2026/27",
+    "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33508_e_0.pdf",
+    "doc_type": "admission",
+    "country": "IT",
+    "programme_ids": [
+      "IT-RM-01"
+    ]
+  },
+  {
+    "doc_id": "de-tum-informatics",
+    "title": "TUM, MSc Informatics (programme page)",
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUM-01"
+    ]
+  },
+  {
+    "doc_id": "de-tum-informatics-living-costs",
+    "title": "TUM, MSc Informatics: official Munich living-cost estimate",
+    "url": "https://www.tum.de/en/studies/fees",
+    "doc_type": "fees",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUM-01"
+    ],
+    "scholarship_ids": [],
+    "note": "Programme-specific living-cost summary from TUM official fees page, checked 2026-11-23; stored in raw_docs/de-tum-informatics-living-costs.md."
+  },
+  {
+    "doc_id": "de-tum-language",
+    "title": "TUM, Application Info Portal: language certificates",
+    "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+    "doc_type": "language",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUM-01"
+    ]
+  },
+  {
+    "doc_id": "de-visa-funds",
+    "title": "German diplomatic mission: student visa, proof of financial resources",
+    "url": "https://nigeria.diplo.de/ng-en/2776104-2776104",
+    "doc_type": "visa_funds",
+    "country": "DE",
+    "programme_ids": []
+  },
+  {
+    "doc_id": "it-visa-funds",
+    "title": "Italian Ministry of Foreign Affairs: study visa, minimum financial means 2026-27 and 2027-28",
+    "url": "https://www.esteri.it/en/?p=46017",
+    "doc_type": "visa_funds",
+    "country": "IT",
+    "programme_ids": []
+  },
+  {
+    "doc_id": "daad-scholarships-overview",
+    "title": "DAAD Scholarships – official overview",
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+    "doc_type": "scholarship",
+    "country": "DE",
+    "programme_ids": [],
+    "scholarship_ids": [
+      "SCH-DE-DAAD-MASTER-ALL",
+      "SCH-DE-DAAD-STEM",
+      "SCH-DE-DAAD-EPOS"
+    ],
+    "note": "Official source-derived knowledge summary; see embedded URL for current call."
+  },
+  {
+    "doc_id": "erasmus-mundus-joint-masters",
+    "title": "Erasmus Mundus Joint Masters – European Commission",
+    "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+    "doc_type": "scholarship",
+    "country": "DE",
+    "programme_ids": [],
+    "scholarship_ids": [
+      "SCH-EMJM-FULL"
+    ],
+    "note": "Official source-derived knowledge summary; see embedded URL for current call."
+  },
+  {
+    "doc_id": "daad-de-hs-emden-indinf",
+    "title": "DAAD listing: Master's in Industrial Informatics – University of Applied Sciences Emden/Leer",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4775/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-HS-EMDEN-INDINF"
+    ],
+    "scholarship_ids": [],
+    "note": "Programme facts updated from official University of Applied Sciences Emden/Leer page and DAAD listing, checked 2026-11-22; see raw_docs/daad-de-hs-emden-indinf.md."
+  },
+  {
+    "doc_id": "daad-de-fhdo-ese",
+    "title": "DAAD listing: Master's in Embedded Systems Engineering (ESE) – Dortmund University of Applied Sciences and Arts",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4513/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-FHDO-ESE"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-tui-csp",
+    "title": "DAAD listing: MSc in Communications and Signal Processing – Technische Universität Ilmenau",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3979/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUI-CSP"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-fra-uas-it",
+    "title": "DAAD listing: Information Technology (IT) – Frankfurt University of Applied Sciences",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3904/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-FRA-UAS-IT"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-owl-it",
+    "title": "DAAD listing: Information Technology – OWL University of Applied Sciences and Arts",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3632/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-OWL-IT"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-tuhh-ics",
+    "title": "DAAD listing: Information and Communication Systems – Hamburg University of Technology",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3747/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUHH-ICS"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-rptu-esy",
+    "title": "DAAD listing: Embedded Computing Systems (ESY) – RPTU University Kaiserslautern-Landau",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3590/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-RPTU-ESY"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-siegen-ee",
+    "title": "DAAD listing: Electrical Engineering (Electronics Design / Communication Engineering / Automation) – University of Siegen",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7927/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-SIEGEN-EE"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-bayreuth-dssmse",
+    "title": "DAAD listing: Digitalisation & Sustainability in Materials Science & Engineering – University of Bayreuth",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9835/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-BAYREUTH-DSSMSE"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-rwth-ce",
+    "title": "DAAD listing: Computer Engineering – RWTH Aachen University",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5226/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-RWTH-CE"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-rostock-cse",
+    "title": "DAAD listing: Computational Science and Engineering (CSE) – University of Rostock",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4593/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-ROSTOCK-CSE"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-rwth-comm",
+    "title": "DAAD listing: Communications Engineering – Major of Electrical Engineering and Information Technology – RWTH Aachen University",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3698/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-RWTH-COMM"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-bremen-cit",
+    "title": "DAAD listing: Communication & Information Technology (MSc CIT) – University of Bremen",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3713/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-BREMEN-CIT"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-thk-ait",
+    "title": "DAAD listing: Automation & IT (Master of Engineering) – TH Köln – University of Applied Sciences",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3961/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-THK-AIT"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-hof-air",
+    "title": "DAAD listing: Artificial Intelligence and Robotics (MSc) – Hof University of Applied Sciences",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8518/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-HOF-AIR"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-rwth-sa",
+    "title": "DAAD listing: Systems and Automation – Major of Electrical Engineering and Information Technology – RWTH Aachen University",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5227/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-RWTH-SA"
+    ],
+    "scholarship_ids": [],
+    "note": "Summary of DAAD programme listing; verify current admission details with university."
+  },
+  {
+    "doc_id": "daad-de-aug-se",
+    "title": "DAAD listing: Master of Science in Software Engineering – University of Augsburg",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4001/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-AUG-SE"
+    ],
+    "scholarship_ids": [],
+    "note": "Official DAAD listing summary; check university page for current details."
+  },
+  {
+    "doc_id": "daad-de-tud-ds",
+    "title": "DAAD listing: Master of Science in Data Science – TU Dortmund University",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8951/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUD-DS"
+    ],
+    "scholarship_ids": [],
+    "note": "Official DAAD listing summary; check university page for current details."
+  },
+  {
+    "doc_id": "daad-de-thi-ai",
+    "title": "DAAD listing: Artificial Intelligence (MSc) – Technische Hochschule Ingolstadt",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9704/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-THI-AI"
+    ],
+    "scholarship_ids": [],
+    "note": "Official DAAD listing summary; check university page for current details."
+  },
+  {
+    "doc_id": "daad-de-hhu-aids",
+    "title": "DAAD listing: Artificial Intelligence and Data Science – Heinrich Heine University Düsseldorf",
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6937/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-HHU-AIDS"
+    ],
+    "scholarship_ids": [],
+    "note": "Official DAAD listing summary; check university page for current details."
+  },
+  {
+    "doc_id": "daad-inregion-iitd-2026",
+    "title": "DAAD In-Region Scholarship at IIT Delhi – Masters Studies",
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57757717",
+    "doc_type": "scholarship",
+    "country": "IN",
+    "programme_ids": [],
+    "scholarship_ids": [
+      "SCH-DAAD-INREGION-IITD-2026"
+    ],
+    "note": "Bangladesh eligibility applies to this specific India-based award only."
+  },
+  {
+    "doc_id": "daad-stem-scholarship",
+    "title": "DAAD Study Scholarships for STEM disciplines – programme-specific call",
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742130",
+    "doc_type": "scholarship",
+    "country": "DE",
+    "programme_ids": [],
+    "scholarship_ids": [
+      "SCH-DE-DAAD-STEM"
+    ],
+    "note": "Specific STEM call; eligibility restricted to developing/emerging countries, tuition-free STEM Master's programmes and call-specific rules."
+  },
+  {
+    "doc_id": "daad-epos-scholarship",
+    "title": "DAAD EPOS – development-related postgraduate courses",
+    "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
+    "doc_type": "scholarship",
+    "country": "DE",
+    "programme_ids": [],
+    "scholarship_ids": [
+      "SCH-DE-DAAD-EPOS"
+    ],
+    "note": "EPOS is restricted to selected listed courses; referenced call includes work-experience conditions."
+  },
+  {
+    "doc_id": "daad-deadline-audit-2026-11-22",
+    "title": "DAAD application periods audit for German MSc programmes (checked 22 November 2026)",
+    "url": "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/",
+    "doc_type": "admission",
+    "country": "DE",
+    "programme_ids": [
+      "DE-TUM-01",
+      "DE-HS-EMDEN-INDINF",
+      "DE-FHDO-ESE",
+      "DE-TUI-CSP",
+      "DE-FRA-UAS-IT",
+      "DE-OWL-IT",
+      "DE-TUHH-ICS",
+      "DE-RPTU-ESY",
+      "DE-SIEGEN-EE",
+      "DE-BAYREUTH-DSSMSE",
+      "DE-RWTH-CE",
+      "DE-ROSTOCK-CSE",
+      "DE-RWTH-COMM",
+      "DE-BREMEN-CIT",
+      "DE-THK-AIT",
+      "DE-HOF-AIR",
+      "DE-RWTH-SA",
+      "DE-AUG-SE",
+      "DE-TUD-DS",
+      "DE-THI-AI",
+      "DE-HHU-AIDS"
+    ]
+  }
+]

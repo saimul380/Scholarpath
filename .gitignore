@@ -1,0 +1,30 @@
+.venv/
+.env
+.state/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+outbox/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+Thumbs.db
+
+# Vector database and runtime databases
+.qdrant/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node dependencies
+node_modules/
+
+# Secrets
+.env.*
+!.env.example
+*.pem
+*.key

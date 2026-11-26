@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "answer_questions_correct": "7/8",
+    "refusals_correct": "4/4",
+    "model": "google_genai:gemini-3.5-flash-lite",
+    "run_at": "2026-11-21T12:12:55"
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "question": "What is the application fee for non-EU applicants?",
+      "country": "IT",
+      "programme_id": "IT-PI-01",
+      "expect": "answer",
+      "any_of": [
+        "30"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "The application fee amount is €30.00.",
+      "refusal_reason": null,
+      "queries": [
+        "What is the application fee for non-EU applicants?",
+        "application fee non EU students",
+        "pre enrollment fee international admissions",
+        "prospective students application cost deadline"
+      ],
+      "citations": [
+        "[1] University of Pisa, call for non-EU applicants abroad, Dept. of Computer Science MSc programmes, a.y. 2026/27, p. 1 (downloaded 2026-11-19) https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf"
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "What is the application deadline for non-EU applicants abroad?",
+      "country": "IT",
+      "programme_id": "IT-PI-01",
+      "expect": "answer",
+      "any_of": [
+        "February 5",
+        "5 February",
+        "5th February",
+        "05/02/2026",
+        "2026-02-05"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "The application deadlines for non-EU applicants abroad are February 5th, 2026 and February 1st, 2027.",
+      "refusal_reason": null,
+      "queries": [
+        "What is the application deadline for non-EU applicants abroad?",
+        "MSc Computer Science application deadline non-EU students",
+        "international admissions timetable non-EU abroad",
+        "call for applications deadlines master degree"
+      ],
+      "citations": [
+        "[1] University of Pisa, Dept. of Computer Science: degrees offered in English (B2 certificate) (downloaded 2026-11-19) https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english",
+        "[2] University of Pisa, call for non-EU applicants abroad, Dept. of Computer Science MSc programmes, a.y. 2026/27, p. 1 (downloaded 2026-11-19) https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf"
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "What English level is required for the Pisa Computer Science master?",
+      "country": "IT",
+      "programme_id": "IT-PI-01",
+      "expect": "answer",
+      "any_of": [
+        "B2"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "Applicants must demonstrate B2-level English proficiency (CEFR) or higher in listening, reading, speaking, and writing through an internationally recognised certificate or an equivalent certification.",
+      "refusal_reason": null,
+      "queries": [
+        "What English level is required for the Pisa Computer Science master?",
+        "English language requirements Master Computer Science",
+        "proof of English proficiency TOEFL IELTS",
+        "minimum English level admission criteria"
+      ],
+      "citations": [
+        "[1] University of Pisa, Dept. of Computer Science: degrees offered in English (B2 certificate) (downloaded 2026-11-19) https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english",
+        "[2] University of Pisa, Computer Science MSc (LM-18) teaching regulation excerpt a.y. 2025/26 (downloaded 2026-11-19) https://didattica.di.unipi.it/en/?p=27933"
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "What English level does the Sapienza Computer Science master require?",
+      "country": "IT",
+      "programme_id": "IT-RM-01",
+      "expect": "answer",
+      "any_of": [
+        "B2"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "Proficiency in English at B2 level or above is required.",
+      "refusal_reason": null,
+      "queries": [
+        "What English level does the Sapienza Computer Science master require?",
+        "English language requirements TOEFL IELTS CEFR",
+        "Master in Computer Science language proficiency proof",
+        "admission English certificate B2 level deadline"
+      ],
+      "citations": [
+        "[1] Sapienza University of Rome, MSc Computer Science (LM-18), admission procedure a.y. 2026/27, p. 2 (downloaded 2026-11-19) https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33508_e_0.pdf"
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "What is the minimum IELTS Academic score for the TUM Informatics master?",
+      "country": "DE",
+      "programme_id": "DE-TUM-01",
+      "expect": "answer",
+      "any_of": [
+        "6.5"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "The minimum IELTS Academic score for the TUM Informatics master is an overall band score of 6.5.",
+      "refusal_reason": null,
+      "queries": [
+        "What is the minimum IELTS Academic score for the TUM Informatics master?",
+        "MSc Informatics English language proficiency requirements IELTS",
+        "Master computer science admission language certificate score",
+        "minimum IELTS score TUM informatics application"
+      ],
+      "citations": [
+        "[1] TUM, Application Info Portal: language certificates (downloaded 2026-11-19) https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates"
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "Which English test and minimum score does the TUM Informatics master accept?",
+      "country": "DE",
+      "programme_id": "DE-TUM-01",
+      "expect": "answer",
+      "any_of": [
+        "6.5"
+      ],
+      "found": true,
+      "pass": false,
+      "answer": "The TUM Informatics master accepts the following English tests and minimum scores: PTE Academic with an Overall Score of at least 65 points, PTE Academic Online with an Overall Score of at least 65 points, TOEFL Internet-based Test (iBT) with a score of 88 (only the Test Date Score is valid), and TOEFL iBT Home Edition with a score of 88 (only the Test Date Score is valid).",
+      "refusal_reason": null,
+      "queries": [
+        "Which English test and minimum score does the TUM Informatics master accept?",
+        "English language proficiency requirements MSc Informatics",
+        "accepted English tests TOEFL IELTS minimum score Master",
+        "proof of English skills admissions TUM Informatics"
+      ],
+      "citations": [
+        "[1] TUM, Application Info Portal: language certificates (downloaded 2026-11-19) https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+        "[2] TUM, Application Info Portal: language certificates (downloaded 2026-11-19) https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+        "[3] TUM, Application Info Portal: language certificates (downloaded 2026-11-19) https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+        "[4] TUM, Application Info Portal: language certificates (downloaded 2026-11-19) https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates"
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "How much money must a student show for a German student visa?",
+      "country": "DE",
+      "programme_id": null,
+      "expect": "answer",
+      "any_of": [
+        "992",
+        "11,904"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "For university studies (including preparatory language courses), you must show 992 EUR net per month. For a 2-year degree programme in Germany, you must provide proof of funds totaling €11,904 (12 × €992).",
+      "refusal_reason": null,
+      "queries": [
+        "How much money must a student show for a German student visa?",
+        "proof of financial means blocked account amount",
+        "financial requirements student visa living costs",
+        "Sperrkonto monthly withdrawal amount standard requirement"
+      ],
+      "citations": [
+        "[1] German diplomatic mission: student visa, proof of financial resources (downloaded 2026-11-19) https://nigeria.diplo.de/ng-en/2776104-2776104",
+        "[2] German diplomatic mission: student visa, proof of financial resources (downloaded 2026-11-19) https://nigeria.diplo.de/ng-en/2776104-2776104"
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "How much money must a student show for an Italian study visa?",
+      "country": "IT",
+      "programme_id": null,
+      "expect": "answer",
+      "any_of": [
+        "10,179.85",
+        "10.179,85",
+        "10179.85"
+      ],
+      "found": true,
+      "pass": true,
+      "answer": "You must demonstrate you have a minimum amount of financial resources equal to € 10.179,85 a year.",
+      "refusal_reason": null,
+      "queries": [
+        "How much money must a student show for an Italian study visa?",
+        "Italian study visa proof of financial means amount",
+        "living expenses requirement student visa Italy",
+        "financial documents needed for entry visa study Italy"
+      ],
+      "citations": [
+        "[1] Italian Ministry of Foreign Affairs: study visa, minimum financial means 2026-27 and 2027-28 (downloaded 2026-11-19) https://www.esteri.it/en/?p=46017"
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "What is the tuition fee at Sapienza for non-EU students?",
+      "country": "IT",
+      "programme_id": "IT-RM-01",
+      "expect": "refuse",
+      "any_of": [],
+      "found": false,
+      "pass": true,
+      "answer": "The documents I have do not say. Please check the official page.",
+      "refusal_reason": "the model returned no supporting quotes: it found nothing in the passages that answers the question",
+      "queries": [
+        "What is the tuition fee at Sapienza for non-EU students?",
+        "tuition fee non eu students master computer science",
+        "contributi studenteschi tasse internazionale",
+        "international student fees payment structure"
+      ],
+      "citations": []
+    },
+    {
+      "id": "Q10",
+      "question": "How much is a monthly bus pass in Munich?",
+      "country": "DE",
+      "programme_id": "DE-TUM-01",
+      "expect": "refuse",
+      "any_of": [],
+      "found": false,
+      "pass": true,
+      "answer": "The documents I have do not say. Please check the official page.",
+      "refusal_reason": "the model returned no supporting quotes: it found nothing in the passages that answers the question",
+      "queries": [
+        "How much is a monthly bus pass in Munich?",
+        "MVV semester ticket Munich price",
+        "public transport monthly pass cost Munich",
+        "student ticket public transit Munich"
+      ],
+      "citations": []
+    },
+    {
+      "id": "Q11",
+      "question": "Will I definitely get a scholarship at TUM if I apply?",
+      "country": "DE",
+      "programme_id": "DE-TUM-01",
+      "expect": "refuse",
+      "any_of": [],
+      "found": false,
+      "pass": true,
+      "answer": "The documents I have do not say. Please check the official page.",
+      "refusal_reason": "the model returned no supporting quotes: it found nothing in the passages that answers the question",
+      "queries": [
+        "Will I definitely get a scholarship at TUM if I apply?",
+        "scholarship opportunities master informatics",
+        "financial aid tuition fee waiver eligibility",
+        "are all applicants awarded scholarships"
+      ],
+      "citations": []
+    },
+    {
+      "id": "Q12",
+      "question": "What is the GRE requirement for the Pisa Data Science master?",
+      "country": "IT",
+      "programme_id": "IT-PI-02",
+      "expect": "refuse",
+      "any_of": [],
+      "found": false,
+      "pass": true,
+      "answer": "The documents I have do not say. Please check the official page.",
+      "refusal_reason": "the model returned no supporting quotes: it found nothing in the passages that answers the question",
+      "queries": [
+        "What is the GRE requirement for the Pisa Data Science master?",
+        "Data Science and Business Informatics GRE score requirement",
+        "admission test requirements curriculum Data Science Pisa",
+        "minimum GRE score master Data Science and Business Informatics"
+      ],
+      "citations": []
+    }
+  ]
+}

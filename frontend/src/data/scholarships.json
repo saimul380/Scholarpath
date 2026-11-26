@@ -1,0 +1,138 @@
+[
+  {
+    "id": "SCH-IT-DSU-TUSCANY",
+    "name": "DSU Tuscany scholarship (regional right-to-study grant)",
+    "provider": "Agenzia Regionale Diritto allo Studio Universitario (DSU), Tuscany",
+    "scope": "regional",
+    "countries": [
+      "IT"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": true,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Amount not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "The Pisa 2026/27 call says this grant gives free accommodation, meals at university dining halls and exemption from tuition fees. The DSU page itself (https://www.dsu.toscana.it/borsa-di-studio) has not been read yet."
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-IT-MAECI",
+    "name": "MAECI scholarships for international students",
+    "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+    "scope": "national",
+    "countries": [
+      "IT"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "The Pisa 2026/27 call says MAECI offers scholarships each year; details are on https://www.esteri.it/en/opportunita/borse-di-studio/, which has not been read yet."
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-IT-IYT",
+    "name": "Invest Your Talent in Italy",
+    "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+    "scope": "national",
+    "countries": [
+      "IT"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "The Pisa 2026/27 call says these programmes take part in this scheme for students from selected countries; whether Bangladesh is a selected country is NOT stated there. Page: https://investyourtalentapplication.esteri.it/ (not read yet)."
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-DE-TUM-WAIVER",
+    "name": "TUM tuition-fee waivers and scholarships for international students",
+    "provider": "Technical University of Munich",
+    "scope": "university",
+    "countries": [
+      "DE"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "TUM says deadlines vary by type of aid. Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers",
+        "retrieved": "2026-11-18",
+        "note": "Linked from TUM's tuition page and programme page; NOT read yet. A TUM faculty page says non-EU applicants can apply for waiver scholarships and exemptions and that deadlines differ by type of aid."
+      }
+    ],
+    "last_verified": "2026-11-18",
+    "status": "needs_details"
+  }
+]

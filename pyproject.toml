@@ -1,0 +1,36 @@
+[project]
+name = "scholarpath"
+version = "0.1.0"
+description = "ScholarPath: AI advisor for MSc study abroad (course project, Grow with Data)"
+requires-python = ">=3.12"
+dependencies = [
+    # Stage 1 (data + tools + tests) needs only these two:
+    "pydantic>=2.11,<3",
+    "python-dotenv>=1.1",
+    # Stage 2+ (LLM, RAG, graph). Same pins as the course repo so versions match.
+    "langchain>=1.3.14,<2",
+    "langgraph>=1.2.10,<1.3",
+    "langchain-google-genai>=4.3.2,<5",
+    "langchain-groq>=1.1.3,<2",
+    "langchain-ollama>=1.1.0,<2",
+    "pydantic-settings>=2.8",
+    "qdrant-client[fastembed]>=1.15",
+    "langchain-qdrant>=1.0",
+    "langchain-text-splitters>=1.1",
+    "pypdf>=6.0",
+    "langgraph-checkpoint-sqlite>=3.1,<4",
+    "fastapi[standard]>=0.165.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ipykernel>=6",   # lets VS Code run the notebooks with this .venv
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

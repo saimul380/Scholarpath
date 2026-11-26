@@ -1,0 +1,49 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	guard_input(guard_input)
+	rewrite_question(rewrite_question)
+	route(route)
+	update_profile(update_profile)
+	shortlist(shortlist)
+	doc_answer(doc_answer)
+	draft_email(draft_email)
+	approval(approval)
+	send_email(send_email)
+	reject_reply(reject_reply)
+	other_reply(other_reply)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> guard_input;
+	approval -.-> reject_reply;
+	approval -.-> send_email;
+	doc_answer --> finalize;
+	draft_email -.-> approval;
+	draft_email -.-> finalize;
+	guard_input -.-> finalize;
+	guard_input -.-> rewrite_question;
+	other_reply --> finalize;
+	reject_reply --> finalize;
+	rewrite_question -.-> finalize;
+	rewrite_question -.-> route;
+	route -.-> doc_answer;
+	route -.-> draft_email;
+	route -.-> finalize;
+	route -.-> other_reply;
+	route -.-> shortlist;
+	route -.-> update_profile;
+	send_email --> finalize;
+	shortlist --> finalize;
+	update_profile -.-> doc_answer;
+	update_profile -.-> draft_email;
+	update_profile -.-> finalize;
+	update_profile -.-> other_reply;
+	update_profile -.-> shortlist;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

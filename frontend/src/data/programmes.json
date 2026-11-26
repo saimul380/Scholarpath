@@ -1,0 +1,1728 @@
+[
+  {
+    "id": "IT-PI-01",
+    "university": "University of Pisa",
+    "name": "MSc in Computer Science (tracks incl. Software, Artificial Intelligence, Data Science, ICT)",
+    "country": "IT",
+    "city": "Pisa",
+    "fields": [
+      "cs",
+      "ai",
+      "ds",
+      "se"
+    ],
+    "language": "en",
+    "duration_months": null,
+    "intake": "2026-autumn",
+    "deadline": "2026-02-05",
+    "deadline_note": "2026/27 call: applications from November 2025 to 5 February 2026 (AoE); admission or rejection by 9 March 2026; admitted students can register until 31 December 2026; classes start mid September 2026. The call for 2027/28 is not collected yet (Pisa publishes its calls around November).",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not stated in the call: it depends on the applicant's country of origin and is announced each June. See the university's tuition-fees page."
+    },
+    "application_fee": {
+      "amount": 30,
+      "currency": "EUR",
+      "note": "2026/27 call: EUR 30.00, required only for applicants with a foreign qualification, one fee per application, up to two applications. (The earlier 2025/26 call used a fee by World Bank income class; the 2026/27 call states a single amount.)"
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum. The call says applicants are selected by graduation performance (CGPA), affinity of the transcript exams with the target Master, and any additional education or work experience in the CV.",
+      "english_tests": {},
+      "english_note": "Pisa's English-taught MSc programmes require an international English certificate at CEFR B2 (IELTS, TOEFL, Cambridge, etc.) or a self-certification, uploaded with the application. No numeric score is stated. The 2026/27 call asks for 'a good knowledge of English'.",
+      "gre_required": null,
+      "prerequisite_note": "Computer Science (LM-18) teaching regulation 2025/26: a three-year degree in Computer Science, Computer Engineering, Mathematics or similar with at least 36 ECTS in INF/01 or ING-INF/05 and at least 18 ECTS in MAT or FIS sectors (equivalents for foreign degrees). Free access, no seat limit. Check the current regulation.",
+      "english_cefr_min": "B2"
+    },
+    "contact_email": "mcs_info@di.unipi.it",
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [
+      "SCH-IT-DSU-TUSCANY",
+      "SCH-IT-MAECI",
+      "SCH-IT-IYT"
+    ],
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "Call for applications of non-EU citizens residing outside Italy, a.y. 2026/27 (University of Pisa, Department of Computer Science): dates, EUR 30 application fee, selection criteria, DSU/MAECI/Invest Your Talent scholarships, contacts"
+      },
+      {
+        "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english",
+        "retrieved": "2026-11-18",
+        "note": "Department of Computer Science: English-taught MSc programmes need a B2 certificate (IELTS, TOEFL, Cambridge, etc.)"
+      },
+      {
+        "url": "https://didattica.di.unipi.it/en/?p=27933",
+        "retrieved": "2026-11-18",
+        "note": "Teaching regulation excerpt a.y. 2025/26 for the Computer Science MSc (LM-18): admission requirements"
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "previous_cycle"
+  },
+  {
+    "id": "IT-PI-02",
+    "university": "University of Pisa",
+    "name": "MSc in Data Science and Business Informatics",
+    "country": "IT",
+    "city": "Pisa",
+    "fields": [
+      "ds"
+    ],
+    "language": "en",
+    "duration_months": null,
+    "intake": "2026-autumn",
+    "deadline": "2026-02-05",
+    "deadline_note": "2026/27 call: applications from November 2025 to 5 February 2026 (AoE); admission or rejection by 9 March 2026; admitted students can register until 31 December 2026; classes start mid September 2026. The call for 2027/28 is not collected yet (Pisa publishes its calls around November).",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not stated in the call: it depends on the applicant's country of origin and is announced each June."
+    },
+    "application_fee": {
+      "amount": 30,
+      "currency": "EUR",
+      "note": "2026/27 call: EUR 30.00, required only for applicants with a foreign qualification, one fee per application, up to two applications. (The earlier 2025/26 call used a fee by World Bank income class; the 2026/27 call states a single amount.)"
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum. The call says applicants are selected by graduation performance (CGPA), affinity of the transcript exams with the target Master, and any additional education or work experience in the CV.",
+      "english_tests": {},
+      "english_note": "Pisa's English-taught MSc programmes require an international English certificate at CEFR B2 (IELTS, TOEFL, Cambridge, etc.) or a self-certification, uploaded with the application. No numeric score is stated. The 2026/27 call asks for 'a good knowledge of English'.",
+      "gre_required": null,
+      "prerequisite_note": "General curricular requirement: a three-year degree in Computer Science and Technology (L-31), Information Engineering (L-8), Statistics (L-41), Economics and Business Management (L-18) or other classes the course page lists (my record may not list all). Free access.",
+      "english_cefr_min": "B2"
+    },
+    "contact_email": "datascience@di.unipi.it",
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [
+      "SCH-IT-DSU-TUSCANY",
+      "SCH-IT-MAECI",
+      "SCH-IT-IYT"
+    ],
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "Call for applications of non-EU citizens residing outside Italy, a.y. 2026/27 (University of Pisa, Department of Computer Science): dates, EUR 30 application fee, selection criteria, DSU/MAECI/Invest Your Talent scholarships, contacts"
+      },
+      {
+        "url": "https://www.unipi.it/en/education/courses/master-degree/data-science-and-business-informatics-wdb-lm-en",
+        "retrieved": "2026-11-18",
+        "note": "Course page: admission free, 2 years, English, B2 required"
+      },
+      {
+        "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english",
+        "retrieved": "2026-11-18",
+        "note": "B2 certificate requirement for English-taught MSc programmes"
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "previous_cycle"
+  },
+  {
+    "id": "DE-TUM-01",
+    "university": "Technical University of Munich (TUM)",
+    "name": "MSc Informatics (full-time, 4 semesters, 120 ECTS; specialisation inside the programme)",
+    "country": "DE",
+    "city": "Munich",
+    "fields": [
+      "cs"
+    ],
+    "language": "en",
+    "duration_months": 24,
+    "intake": "2027-autumn",
+    "deadline": "2027-05-31",
+    "deadline_note": "TUM's page gives a recurring window, not a year: winter semester 1 Feb to 31 May, summer semester 1 Oct to 30 Nov. The 2027 date is taken from that pattern; confirm it on TUM's dates page. Applicants who need a visa should apply early.",
+    "tuition_per_year": {
+      "amount": 12000,
+      "currency": "EUR",
+      "note": "TUM states 6,000 EUR per semester for students from third countries (full-time) for this programme, so 12,000 EUR per year. The semester student fee (97 EUR per semester on the page) is NOT included here. Waivers and scholarships exist (see SCH-DE-TUM-WAIVER)."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not stated on the programme page. Applicants with a non-German degree use uni-assist for preliminary document review (VPD); its fee was not collected."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "Admission is by aptitude assessment; the programme page gives no numeric minimum.",
+      "english_tests": {
+        "IELTS": 6.5
+      },
+      "english_note": "TUM's language-certificates page: IELTS Academic with an overall band of at least 6.5; other certificates (e.g. Cambridge CPE grades A to C) are also accepted (TOEFL and other minimums not collected). School grades do not count for a Master's. Some School of CIT programmes accept an English-language Bachelor's thesis instead; check this programme's regulations.",
+      "gre_required": null,
+      "prerequisite_note": "Aptitude-assessment criteria are in the programme's academic and examination regulations (FPSO), not read yet."
+    },
+    "contact_email": null,
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [
+      "SCH-DE-TUM-WAIVER"
+    ],
+    "sources": [
+      {
+        "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+        "retrieved": "2026-11-18",
+        "note": "Official TUM programme page: key data, application periods, student fee, English requirement, 6,000 EUR per semester for third-country students"
+      },
+      {
+        "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+        "retrieved": "2026-11-18",
+        "note": "TUM language certificates page: IELTS Academic overall 6.5"
+      },
+      {
+        "url": "https://www.tum.de/en/studies/fees",
+        "retrieved": "2026-11-23",
+        "note": "Official TUM fees and costs page, modified 2026-10-28 in saved HTML: Munich-area single-person monthly living expenses approx. €1,300–€2,000; summer semester 2026 student fee €97."
+      }
+    ],
+    "last_verified": "2026-11-18",
+    "status": "draft",
+    "living_cost_monthly": {
+      "amount": 1650,
+      "currency": "EUR",
+      "note": "Official TUM estimate for a single-person household in the greater Munich area: €1,300–€2,000/month. €1,650 is the range midpoint stored only for rough comparison; actual costs vary, especially with rent. TUM separately lists the summer-semester 2026 student fee as €97/semester (not included in monthly living costs)."
+    }
+  },
+  {
+    "id": "IT-RM-01",
+    "university": "Sapienza University of Rome",
+    "name": "MSc in Computer Science (LM-18, taught in English, 2 years)",
+    "country": "IT",
+    "city": "Rome",
+    "fields": [
+      "cs"
+    ],
+    "language": "en",
+    "duration_months": 24,
+    "intake": "2026-autumn",
+    "deadline": "2026-09-15",
+    "deadline_note": "Eligibility-check request (EUR 10 fee) for the 2026/27 cycle: 15 September 2026 was the ONLY applicable date for non-EU applicants who need a student visa; other dates (15 Oct, 17 Nov, 17 Dec 2026, 14 Jan 2027) were for other applicants. A mandatory pre-acceptance letter is needed for non-EU applicants abroad. The 2027/28 notice is not published in my sources yet.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not stated in the admission notice; Sapienza's fee regulations (income-based) were not read."
+    },
+    "application_fee": {
+      "amount": 10,
+      "currency": "EUR",
+      "note": "EUR 10 paid via Infostud for the eligibility check. Enrolment fees are separate."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No GPA cut-off. Degrees in classes L-31 or L-8 with a final mark of at least 100/110 are approved directly; otherwise an admission interview on computer science fundamentals is required.",
+      "english_tests": {},
+      "english_cefr_min": "B2",
+      "english_note": "English at B2 or above must be shown by appropriate certification; alternatively the committee may require an interview.",
+      "gre_required": null,
+      "prerequisite_note": "At least 90 CFU in listed sectors (INF/01, ING-INF/01-05, FIS, MAT, SECS-S/01, SECS-S/06), of which 72 CFU in core mathematics, physics, computer science and ICT subjects, plus knowledge of programming languages, algorithms and data structures, architectures, databases, networks, operating systems and computability. Missing credits can be added through single exams."
+    },
+    "contact_email": null,
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33508_e_0.pdf",
+        "retrieved": "2026-11-18",
+        "note": "Official Sapienza admission procedure for the MSc in Computer Science, academic year 2026/27"
+      }
+    ],
+    "last_verified": "2026-11-18",
+    "status": "previous_cycle"
+  },
+  {
+    "id": "DE-HS-EMDEN-INDINF",
+    "university": "University of Applied Sciences Emden/Leer",
+    "name": "Master's in Industrial Informatics",
+    "country": "DE",
+    "city": "Emden",
+    "fields": [
+      "cs",
+      "ee",
+      "embedded",
+      "automation",
+      "it"
+    ],
+    "language": "en",
+    "duration_months": 18,
+    "intake": "winter_and_summer",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee. Official Emden campus semester contribution is €435.80 for fall term 2026/27 (separate from monthly living expenses)."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": "B2",
+      "english_note": "DAAD states CEFR B2; numeric IELTS not verified.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor in Computer Science, Electrical Engineering or equivalent technical programme; 210 ECTS standard entry, with a supplementary 30 ECTS route for some 180 ECTS graduates; real-time systems and software engineering knowledge required."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www.hs-emden-leer.de/en/current-students/faculties/technology/study-programs/industrial-informatics-master",
+        "retrieved": "2026-11-22",
+        "note": "Official university programme page: 3 semesters, winter and summer intake, EU/non-EU deadlines, 210 ECTS/degree eligibility and application via uni-assist."
+      },
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4775/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      },
+      {
+        "url": "https://www.hs-emden-leer.de/en/institutions/international-office/international-students/living-expenses/",
+        "retrieved": "2026-11-23",
+        "note": "DAAD listing reports accommodation approx. €300–450/month in Emden; this is housing only, not a complete monthly budget."
+      },
+      {
+        "url": "https://www.hs-emden-leer.de/en/university-of-applied-sciences/organization/departments-a-z/international-office/international-students/living-expenses",
+        "retrieved": "2026-11-23",
+        "note": "Official Emden/Leer living-expenses page saved by user. Fall term 2026/27 Emden campus semester contribution €435.80; monthly components for dorm/private rent, insurance, food and personal expenses. No single official all-in monthly total is stated."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "EU countries",
+        "start_date": null,
+        "end_date": "01-15",
+        "display": "Until 15 January",
+        "cycle_scope": "Official university recurring deadline"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "non-EU countries",
+        "start_date": null,
+        "end_date": "11-30",
+        "display": "Until 30 November",
+        "cycle_scope": "Official university recurring deadline"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "EU countries",
+        "start_date": null,
+        "end_date": "07-15",
+        "display": "Until 15 July",
+        "cycle_scope": "Official university recurring deadline"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "non-EU countries",
+        "start_date": null,
+        "end_date": "05-30",
+        "display": "Until 30 May",
+        "cycle_scope": "Official university recurring deadline"
+      }
+    ],
+    "programme_url": "https://www.hs-emden-leer.de/en/current-students/faculties/technology/study-programs/industrial-informatics-master",
+    "living_cost_monthly": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "The university does not publish one official overall monthly total. Its official component estimates (monthly) are: dorm rent incl. utilities €200–€240, private rent incl. utilities €300–€450, health insurance (up to age 30) approx. €120, food approx. €200, personal expenses approx. €150. Adding the listed components gives an indicative €670–€710/month with dorm housing or €770–€920/month with private housing; these are calculated estimates, not an official stated total, and exclude semester contribution and learning materials. Figures are based on the German Student Union's 22nd Social Survey and may change."
+    }
+  },
+  {
+    "id": "DE-FHDO-ESE",
+    "university": "Dortmund University of Applied Sciences and Arts",
+    "name": "Master's in Embedded Systems Engineering (ESE)",
+    "country": "DE",
+    "city": "Dortmund",
+    "fields": [
+      "cs",
+      "ee",
+      "embedded",
+      "automation",
+      "robotics"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD My GUIDE lists applicant-specific winter-semester windows: non-EU 1 March–15 June; EU 15 May–15 July. Confirm the target intake year on FH Dortmund official deadline calendar.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee listed by DAAD; semester social contribution in mid-three-figure EUR range, current amount not verified."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Related engineering background; verify exact curricular requirements on university page."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www.fh-dortmund.de/ese?loc=en-US",
+        "retrieved": "2026-11-22",
+        "note": "Official FH Dortmund programme page: programme details, course facts, social contribution and requirements."
+      },
+      {
+        "url": "https://www.myguide.de/en/international-programmes-master/detail/fachhochschule-dortmund-masters-in-embedded-systems-engineering-ese-4513/?ip-id=4513",
+        "retrieved": "2026-11-22",
+        "note": "DAAD My GUIDE listing: applicant-group-specific winter-semester application periods (EU 15 May–15 July; non-EU 1 March–15 June)."
+      },
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/pdf/merged/?courseIds%5B0%5D=4513",
+        "retrieved": "2026-11-22",
+        "note": "DAAD programme PDF: application deadlines non-EU 15 June and EU 15 July."
+      },
+      {
+        "url": "https://www2.fh-dortmund.de/studieren/bewerben-einschreiben/fristen-und-termine.php?loc=en",
+        "retrieved": "2026-11-22",
+        "note": "Official FH Dortmund general deadline calendar; English-language non-EU Master programmes listed for 1 March–15 June in winter semester 2026/27."
+      },
+      {
+        "url": "https://www.fh-dortmund.de/studieren/leben-und-wohnen/kosten-finanzierung.php?loc=en-US",
+        "retrieved": "2026-11-23",
+        "note": "Official programme/university living-cost source used to populate living_cost_monthly."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "programme_url": "https://www.fh-dortmund.de/ese?loc=en-US",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "non-EU countries",
+        "start_date": "03-01",
+        "end_date": "06-15",
+        "display": "1 March – 15 June",
+        "cycle_scope": "DAAD My GUIDE recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "EU countries",
+        "start_date": "05-15",
+        "end_date": "07-15",
+        "display": "15 May – 15 July",
+        "cycle_scope": "DAAD My GUIDE recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 992,
+      "currency": "EUR",
+      "note": "FH Dortmund recommends €992/month available. Its itemised monthly budget varies with housing; estimated total approx. €983–€1,133."
+    }
+  },
+  {
+    "id": "DE-TUI-CSP",
+    "university": "Technische Universität Ilmenau",
+    "name": "MSc in Communications and Signal Processing",
+    "country": "DE",
+    "city": "Ilmenau",
+    "fields": [
+      "ee",
+      "comm",
+      "it"
+    ],
+    "language": "en",
+    "duration_months": 24,
+    "intake": "winter",
+    "deadline": null,
+    "deadline_note": "Winter semester intake; the first semester starts in October. Check the application portal for the current deadline.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fees (DAAD Costs / Funding section lists tuition fees per semester as None)."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 7
+      },
+      "english_cefr_min": null,
+      "english_note": "DAAD states C1 and IELTS Academic 7.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor (at least 180 CP) in Electrical Engineering, Information Technology, Media Technology or similar; knowledge in communications, DSP, signal/system theory, networks, linear algebra, stochastic processes and programming."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3979/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD listing and Costs / Funding section supplied by the user; tuition fees per semester: None; semester contribution approx. EUR 320; living costs approx. EUR 860/month; duration 4 semesters; winter semester."
+      },
+      {
+        "url": "https://campus.tu-ilmenau.de/apply",
+        "retrieved": "2026-11-22",
+        "note": "Official application portal referenced by DAAD for current application periods."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "semester_contribution": {
+      "amount": 320,
+      "currency": "EUR",
+      "note": "Approx. per semester; includes a rail/bus ticket and reduced prices in university canteen and cafeterias."
+    },
+    "living_cost_monthly": {
+      "amount": 860,
+      "currency": "EUR",
+      "note": "Approx. €860/month including apartment rent (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-FRA-UAS-IT",
+    "university": "Frankfurt University of Applied Sciences",
+    "name": "Information Technology (IT)",
+    "country": "DE",
+    "city": "Frankfurt am Main",
+    "fields": [
+      "cs",
+      "ee",
+      "comm",
+      "it"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 5.5
+      },
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "See university admission page; exact academic prerequisites not extracted."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3904/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": null,
+        "end_date": "04-15",
+        "display": "Until 15 April",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1100,
+      "currency": "EUR",
+      "note": "Published range €1,000–€1,200/month; midpoint recorded for rough comparison only. DAAD programme listing."
+    }
+  },
+  {
+    "id": "DE-OWL-IT",
+    "university": "OWL University of Applied Sciences and Arts",
+    "name": "Information Technology",
+    "country": "DE",
+    "city": "Lemgo",
+    "fields": [
+      "cs",
+      "ee",
+      "it"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD listing directs applicants to the university website for application periods; exact dates were not independently verified in this pass. Check the official university link before applying.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "See university admission page; exact academic prerequisites not extracted."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3632/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      },
+      {
+        "url": "https://www.th-owl.de/files/subwebs/international/Budget_Planning_2024.pdf",
+        "retrieved": "2026-11-23",
+        "note": "Official programme/university living-cost source used to populate living_cost_monthly."
+      },
+      {
+        "url": "https://www.th-owl.de/files/subwebs/international/downloads/Incomings/Fact_Sheet_TH_OWL_WS_2026_SoSe_2027.pdf",
+        "retrieved": "2026-11-23",
+        "note": "TH OWL international fact sheet states Lemgo campus housing estimate €300–450/month all inclusive; this is rent only, not total living cost."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "needs_details",
+    "application_periods": [],
+    "living_cost_monthly": {
+      "amount": 935,
+      "currency": "EUR",
+      "note": "Regular monthly budget from TH OWL official budget-planning sheet: low €800, regular €935, high €1,225. Source document is 2024; re-check for current prices."
+    }
+  },
+  {
+    "id": "DE-TUHH-ICS",
+    "university": "Hamburg University of Technology",
+    "name": "Information and Communication Systems",
+    "country": "DE",
+    "city": "Hamburg",
+    "fields": [
+      "ee",
+      "comm",
+      "it"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee; approx. EUR 390 semester contribution (DAAD listing; verify current amount)."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 6.5
+      },
+      "english_cefr_min": "C1",
+      "english_note": "DAAD listing states C1 and IELTS Academic 6.5.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor of Science or equivalent in a relevant subject; subject-specific requirements and very good previous academic performance."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3747/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": null,
+        "end_date": "03-01",
+        "display": "Until 1 March",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1000,
+      "currency": "EUR",
+      "note": "Around €1,000/month (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-RPTU-ESY",
+    "university": "RPTU University Kaiserslautern-Landau",
+    "name": "Embedded Computing Systems (ESY)",
+    "country": "DE",
+    "city": "Kaiserslautern",
+    "fields": [
+      "ee",
+      "cs",
+      "embedded"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee; semester social fee EUR 350 (DAAD page, verify current amount); foreign certificate assessment fee EUR 60."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "DAAD minimum CGPA 3.5/4.0 or equivalent.",
+      "english_tests": {
+        "IELTS Academic": 6.0
+      },
+      "english_cefr_min": "B2",
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor in Electrical Engineering or equivalent related field. DAAD states minimum CGPA 3.5/4.0 or equivalent; do not interpret this as a below-3.50 allowance. GRE recommended."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3590/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": "11-01",
+        "end_date": "04-30",
+        "display": "1 November – 30 April",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "all countries",
+        "start_date": "05-01",
+        "end_date": "10-31",
+        "display": "1 May – 31 October",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 850,
+      "currency": "EUR",
+      "note": "Approx. €850/month including accommodation, health insurance, food, internet and phone (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-SIEGEN-EE",
+    "university": "University of Siegen",
+    "name": "Electrical Engineering (Electronics Design / Communication Engineering / Automation)",
+    "country": "DE",
+    "city": "Siegen",
+    "fields": [
+      "ee",
+      "comm",
+      "embedded",
+      "automation"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD listing indicates Winter and summer intake; current cycle deadline not verified. Check official page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Verify subject-credit prerequisites with University of Siegen."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7927/",
+        "retrieved": "2026-11-21",
+        "note": "Official DAAD International Programmes listing; retrieved 2026-11-21. Current university cycle details may change."
+      },
+      {
+        "url": "https://www.uni-siegen.de/en/financing-incoming",
+        "retrieved": "2026-11-23",
+        "note": "Official programme/university living-cost source used to populate living_cost_monthly."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "needs_details",
+    "living_cost_monthly": {
+      "amount": 900,
+      "currency": "EUR",
+      "note": "University of Siegen recommends approx. €800–€1,000/month; midpoint recorded for rough comparison only."
+    }
+  },
+  {
+    "id": "DE-BAYREUTH-DSSMSE",
+    "university": "University of Bayreuth",
+    "name": "Digitalisation & Sustainability in Materials Science & Engineering",
+    "country": "DE",
+    "city": "Bayreuth",
+    "fields": [
+      "materials",
+      "ds",
+      "automation"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 6.5
+      },
+      "english_cefr_min": "B2",
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor in Materials Science & Engineering or Engineering Science (or equivalent); at least 150 credits at application if degree not yet complete. Conditional admission possible up to 20 CP."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9835/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      },
+      {
+        "url": "https://www.international-office.uni-bayreuth.de/en/come-to-bayreuth/welcome-services/International-Students/",
+        "retrieved": "2026-11-23",
+        "note": "Official programme/university living-cost source used to populate living_cost_monthly."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "all countries",
+        "start_date": "09-01",
+        "end_date": "01-15",
+        "display": "1 September – 15 January",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": "03-01",
+        "end_date": "06-15",
+        "display": "1 March – 15 June",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 950,
+      "currency": "EUR",
+      "note": "University of Bayreuth estimates €900–€1,000/month; midpoint recorded for rough comparison only."
+    }
+  },
+  {
+    "id": "DE-RWTH-CE",
+    "university": "RWTH Aachen University",
+    "name": "Computer Engineering",
+    "country": "DE",
+    "city": "Aachen",
+    "fields": [
+      "cs",
+      "ee",
+      "embedded"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Check RWTH programme regulations for exact subject prerequisites."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5226/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "EU countries, Iceland, Norway, Liechtenstein",
+        "start_date": "12-02",
+        "end_date": "01-15",
+        "display": "2 December – 15 January",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "non-EU countries, Switzerland, United Kingdom",
+        "start_date": "06-01",
+        "end_date": "09-01",
+        "display": "1 June – 1 September",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "EU countries, Iceland, Norway, Liechtenstein",
+        "start_date": "05-02",
+        "end_date": "07-15",
+        "display": "2 May – 15 July",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "non-EU countries, Switzerland, United Kingdom",
+        "start_date": "12-01",
+        "end_date": "03-01",
+        "display": "1 December – 1 March",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1100,
+      "currency": "EUR",
+      "note": "Estimated cost of living and studying approx. €1,100/month (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-ROSTOCK-CSE",
+    "university": "University of Rostock",
+    "name": "Computational Science and Engineering (CSE)",
+    "country": "DE",
+    "city": "Rostock",
+    "fields": [
+      "cs",
+      "ds",
+      "ee"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Interdisciplinary programme; detailed subject prerequisites require university verification."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4593/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      },
+      {
+        "url": "https://www.uni-rostock.de/en/international-affairs/incoming/degree-students/financingstipends/",
+        "retrieved": "2026-11-23",
+        "note": "Official programme/university living-cost source used to populate living_cost_monthly."
+      },
+      {
+        "url": "https://www.uni-rostock.de/en/international-affairs/incoming/gueststudies-erasmus/faq-frequently-asked-questions/",
+        "retrieved": "2026-11-23",
+        "note": "University FAQ itemises dormitory, food, books, personal expenses and insurance at approx. €1,148–€1,370 total; used as a caveat against the separate €980 estimate."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": "04-01",
+        "end_date": "05-30",
+        "display": "1 April – 30 May",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "all countries",
+        "start_date": "10-01",
+        "end_date": "11-30",
+        "display": "1 October – 30 November",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 980,
+      "currency": "EUR",
+      "note": "University of Rostock estimate approx. €980/month. Another university FAQ gives a higher illustrative budget depending on dormitory and personal expenses; see source note."
+    }
+  },
+  {
+    "id": "DE-RWTH-COMM",
+    "university": "RWTH Aachen University",
+    "name": "Communications Engineering – Major of Electrical Engineering and Information Technology",
+    "country": "DE",
+    "city": "Aachen",
+    "fields": [
+      "ee",
+      "comm"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Apply to MSc Electrical Engineering and Information Technology and choose major; check faculty subject-credit requirements."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3698/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "EU countries, Iceland, Norway, Liechtenstein",
+        "start_date": "12-02",
+        "end_date": "01-15",
+        "display": "2 December – 15 January",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "non-EU countries, Switzerland, United Kingdom",
+        "start_date": "06-01",
+        "end_date": "09-01",
+        "display": "1 June – 1 September",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "EU countries, Iceland, Norway, Liechtenstein",
+        "start_date": "05-02",
+        "end_date": "07-15",
+        "display": "2 May – 15 July",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "non-EU countries, Switzerland, United Kingdom",
+        "start_date": "12-01",
+        "end_date": "03-01",
+        "display": "1 December – 1 March",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1100,
+      "currency": "EUR",
+      "note": "Estimated cost of living and studying approx. €1,100/month (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-BREMEN-CIT",
+    "university": "University of Bremen",
+    "name": "Communication & Information Technology (MSc CIT)",
+    "country": "DE",
+    "city": "Bremen",
+    "fields": [
+      "ee",
+      "comm",
+      "it"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Unknown"
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "See University of Bremen admission regulations; exact prerequisite not extracted."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3713/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "all countries",
+        "start_date": "08-01",
+        "end_date": "10-15",
+        "display": "1 August – 15 October",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 950,
+      "currency": "EUR",
+      "note": "DAAD listing estimates approx. €800–€1,100/month for students under 30 and €900–€1,300+ for students over 30; midpoint €950 recorded for the under-30 range only."
+    }
+  },
+  {
+    "id": "DE-THK-AIT",
+    "university": "TH Köln – University of Applied Sciences",
+    "name": "Automation & IT (Master of Engineering)",
+    "country": "DE",
+    "city": "Gummersbach",
+    "fields": [
+      "ee",
+      "cs",
+      "automation",
+      "it",
+      "ai"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD listing directs applicants to the university website for application periods; exact dates were not independently verified in this pass. Check the official university link before applying.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee; approx EUR 353 semester contribution (DAAD listing; verify current amount)."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 6.0
+      },
+      "english_cefr_min": "B2",
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": null,
+      "prerequisite_note": "Completed Bachelor's or comparable degree in Electrical Engineering or related fields."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3961/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "needs_details",
+    "application_periods": [],
+    "living_cost_monthly": {
+      "amount": 1100,
+      "currency": "EUR",
+      "note": "Published monthly estimate €1,000–€1,200; midpoint recorded for rough comparison only (DAAD listing)."
+    }
+  },
+  {
+    "id": "DE-HOF-AIR",
+    "university": "Hof University of Applied Sciences",
+    "name": "Artificial Intelligence and Robotics (MSc)",
+    "country": "DE",
+    "city": "Hof",
+    "fields": [
+      "cs",
+      "ai",
+      "robotics"
+    ],
+    "language": "en",
+    "duration_months": 36,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee; administrative fee approx EUR 150 per semester."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 6.5
+      },
+      "english_cefr_min": null,
+      "english_note": "DAAD lists IELTS 6.5 or TOEFL 90; German A1 also required.",
+      "gre_required": null,
+      "prerequisite_note": "Foreign university entrance qualifications checked by uni-assist; exact degree prerequisite to confirm with university."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8518/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "all countries",
+        "start_date": "11-05",
+        "end_date": "11-30",
+        "display": "5 November – 30 November",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 900,
+      "currency": "EUR",
+      "note": "Student living expenses estimated at €800–€1,000/month; midpoint recorded for rough comparison only (DAAD listing)."
+    }
+  },
+  {
+    "id": "DE-RWTH-SA",
+    "university": "RWTH Aachen University",
+    "name": "Systems and Automation – Major of Electrical Engineering and Information Technology",
+    "country": "DE",
+    "city": "Aachen",
+    "fields": [
+      "ee",
+      "automation",
+      "comm"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee; student services contribution approx EUR 360 per semester (DAAD listing; verify current amount)."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 6.0
+      },
+      "english_cefr_min": "B2",
+      "english_note": "Numeric IELTS/TOEFL requirement not verified from the retrieved DAAD excerpt.",
+      "gre_required": true,
+      "prerequisite_note": "Apply to MSc Electrical Engineering and Information Technology; subject-credit requirements include advanced mathematics, physics, EE, informatics, control/systems theory and application courses; GRE required for most applicants."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5227/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "summer",
+        "applicant_group": "EU countries, Iceland, Norway, Liechtenstein",
+        "start_date": "12-02",
+        "end_date": "01-15",
+        "display": "2 December – 15 January",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "non-EU countries, Switzerland, United Kingdom",
+        "start_date": "06-01",
+        "end_date": "09-01",
+        "display": "1 June – 1 September",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "EU countries, Iceland, Norway, Liechtenstein",
+        "start_date": "05-02",
+        "end_date": "07-15",
+        "display": "2 May – 15 July",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "non-EU countries, Switzerland, United Kingdom",
+        "start_date": "12-01",
+        "end_date": "03-01",
+        "display": "1 December – 1 March",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1100,
+      "currency": "EUR",
+      "note": "Estimated cost of living and studying approx. €1,100/month (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-AUG-SE",
+    "university": "University of Augsburg",
+    "name": "Master of Science in Software Engineering",
+    "country": "DE",
+    "city": "Augsburg",
+    "fields": [
+      "cs",
+      "se",
+      "embedded",
+      "ai",
+      "ds"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": 0,
+      "currency": "EUR",
+      "note": "No tuition fee; approx. EUR 180 semester contribution."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": "B2",
+      "english_note": "DAAD states B2; placement test/interview proof. English unless all participants speak German.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor degree in Computer Science or closely related field; outstanding grades and personal dedication."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4001/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": null,
+        "end_date": "05-01",
+        "display": "Until 1 May",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1000,
+      "currency": "EUR",
+      "note": "Approx. €1,000/month (DAAD programme listing)."
+    }
+  },
+  {
+    "id": "DE-TUD-DS",
+    "university": "TU Dortmund University",
+    "name": "Master of Science in Data Science",
+    "country": "DE",
+    "city": "Dortmund",
+    "fields": [
+      "cs",
+      "ds",
+      "ai"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Tuition fee not verified; Not available in our database."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 5.5
+      },
+      "english_cefr_min": null,
+      "english_note": "Numeric English test minimum not verified.",
+      "gre_required": null,
+      "prerequisite_note": "Built on Data Science BSc; strong statistical and mathematical theory; check self-assessment for mathematics, statistics and computer science foundation."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8951/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      },
+      {
+        "url": "https://www.tu-dortmund.de/en/students/financing-of-studies/study-costs/",
+        "retrieved": "2026-11-23",
+        "note": "Official TU Dortmund Study Costs page saved by user. Reports semester fee around €300, international student health insurance €125–€150/month, and €940/month average spending from the 2021 Social Survey; not a current overall cost guarantee."
+      },
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8951/",
+        "retrieved": "2026-11-23",
+        "note": "Official DAAD programme listing saved by user: €861/month is explicitly described as an absolute minimum/visa-budget floor, not a typical actual living-cost estimate."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "EU countries",
+        "start_date": "03-15",
+        "end_date": "10-01",
+        "display": "15 March – 1 October",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "EU countries",
+        "start_date": "11-02",
+        "end_date": "04-02",
+        "display": "2 November – 2 April",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "winter",
+        "applicant_group": "non-EU countries",
+        "start_date": "01-04",
+        "end_date": "05-15",
+        "display": "4 January – 15 May",
+        "cycle_scope": "DAAD recurring listing"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "non-EU countries",
+        "start_date": "11-02",
+        "end_date": "01-15",
+        "display": "2 November – 15 January",
+        "cycle_scope": "DAAD recurring listing"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "No current official programme-specific overall monthly living-cost estimate was found. DAAD lists €861/month only as an absolute minimum/visa-budget floor, explicitly not a typical actual cost. TU Dortmund's official Study Costs page reports €940/month as the average student spending in the 2021 German Student Services Social Survey (rent €380, food €198, clothing €46, learning materials €31, transport €89, health expenses €100, phone/internet/broadcast €31, leisure €65); this is a dated 2021 reference, not a current 2026 estimate. TU Dortmund separately says student health insurance for international students averages €125–€150/month and semester fee is around €300/semester."
+    }
+  },
+  {
+    "id": "DE-THI-AI",
+    "university": "Technische Hochschule Ingolstadt",
+    "name": "Artificial Intelligence (MSc)",
+    "country": "DE",
+    "city": "Ingolstadt",
+    "fields": [
+      "cs",
+      "ai",
+      "ds"
+    ],
+    "language": "en",
+    "duration_months": 36,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD-listed application period(s) are recorded below. These are recurring listing windows unless explicitly labelled with a year; they are not a guarantee of the university deadline for a future intake. Confirm the intended intake cycle on the official university application page.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Tuition fee not verified; Not available in our database."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {
+        "IELTS Academic": 5.5
+      },
+      "english_cefr_min": "B2",
+      "english_note": "Numeric English test minimum not verified.",
+      "gre_required": null,
+      "prerequisite_note": "Bachelor in Artificial Intelligence, Data Science or related field."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9704/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "partially_verified",
+    "application_periods": [
+      {
+        "semester": "winter",
+        "applicant_group": "all countries",
+        "start_date": "2027-04-01",
+        "end_date": "2027-07-15",
+        "display": "1 April 2027 – 15 July 2027",
+        "cycle_scope": "explicit DAAD dates"
+      },
+      {
+        "semester": "summer",
+        "applicant_group": "all countries",
+        "start_date": "2026-10-15",
+        "end_date": "2027-01-15",
+        "display": "15 October 2026 – 15 January 2027",
+        "cycle_scope": "explicit DAAD dates"
+      }
+    ],
+    "living_cost_monthly": {
+      "amount": 1072,
+      "currency": "EUR",
+      "note": "DAAD itemised costs total approx. €947–€1,097/month based on its stated housing and food ranges; midpoint recorded for rough comparison only. Tuition is separately charged to non-EU students."
+    }
+  },
+  {
+    "id": "DE-HHU-AIDS",
+    "university": "Heinrich Heine University Düsseldorf",
+    "name": "Artificial Intelligence and Data Science",
+    "country": "DE",
+    "city": "Düsseldorf",
+    "fields": [
+      "cs",
+      "ai",
+      "ds"
+    ],
+    "language": "en",
+    "duration_months": 48,
+    "intake": "not_confirmed",
+    "deadline": null,
+    "deadline_note": "DAAD listing directs applicants to the university website for application periods; exact dates were not independently verified in this pass. Check the official university link before applying.",
+    "tuition_per_year": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Tuition fee not verified; Not available in our database."
+    },
+    "application_fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database."
+    },
+    "requirements": {
+      "min_cgpa_4": null,
+      "cgpa_note": "No numeric minimum verified.",
+      "english_tests": {},
+      "english_cefr_min": null,
+      "english_note": "Numeric English test minimum not verified.",
+      "gre_required": null,
+      "prerequisite_note": "Programme focuses on AI and Data Science theory and applications; detailed academic prerequisites not collected."
+    },
+    "joint_programme": false,
+    "partner_countries": [],
+    "scholarship_ids": [],
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6937/",
+        "retrieved": "2026-11-22",
+        "note": "DAAD International Programmes listing checked 2026-11-22. Application-period details are stored in application_periods when explicitly published; recurring windows must be confirmed for the target intake."
+      }
+    ],
+    "last_verified": "2026-11-23",
+    "status": "needs_details",
+    "application_periods": [],
+    "living_cost_monthly": {
+      "amount": 1000,
+      "currency": "EUR",
+      "note": "At least €1,000/month for modest living (DAAD programme listing)."
+    }
+  }
+]

@@ -1,0 +1,65 @@
+.message-text {
+  color: inherit;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.message-text p {
+  margin: 0 0 0.8rem;
+}
+.message-text p:last-child {
+  margin-bottom: 0;
+}
+.message-text h3 {
+  margin: 1.1rem 0 0.45rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  font-weight: 700;
+}
+.message-text ul,
+.message-text ol {
+  margin: 0.35rem 0 0.9rem;
+  padding-left: 1.35rem;
+}
+.message-text li {
+  margin: 0.25rem 0;
+  padding-left: 0.12rem;
+}
+.message-text strong {
+  font-weight: 700;
+}
+.message-text a {
+  color: var(--accent, #426b9a);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.message-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  margin: 0.65rem 0 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.24));
+  border-radius: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+.message-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.message-table th, .message-table td {
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border, rgba(128, 128, 128, 0.18));
+}
+.message-table th {
+  font-weight: 700;
+  background: var(--surface-muted, rgba(128, 128, 128, 0.09));
+  white-space: nowrap;
+}
+.message-table tbody tr:last-child td { border-bottom: 0; }
+.message-table td { min-width: 110px; }

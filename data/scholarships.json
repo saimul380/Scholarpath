@@ -1,0 +1,313 @@
+[
+  {
+    "id": "SCH-IT-DSU-TUSCANY",
+    "name": "DSU Tuscany scholarship (regional right-to-study grant)",
+    "provider": "Agenzia Regionale Diritto allo Studio Universitario (DSU), Tuscany",
+    "scope": "regional",
+    "countries": [
+      "IT"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": true,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Amount not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "The Pisa 2026/27 call says this grant gives free accommodation, meals at university dining halls and exemption from tuition fees. The DSU page itself (https://www.dsu.toscana.it/borsa-di-studio) has not been read yet."
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-IT-MAECI",
+    "name": "MAECI scholarships for international students",
+    "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+    "scope": "national",
+    "countries": [
+      "IT"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "The Pisa 2026/27 call says MAECI offers scholarships each year; details are on https://www.esteri.it/en/opportunita/borse-di-studio/, which has not been read yet."
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-IT-IYT",
+    "name": "Invest Your Talent in Italy",
+    "provider": "Italian Ministry of Foreign Affairs and International Cooperation (MAECI)",
+    "scope": "national",
+    "countries": [
+      "IT"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf",
+        "retrieved": "2026-11-19",
+        "note": "The Pisa 2026/27 call says these programmes take part in this scheme for students from selected countries; whether Bangladesh is a selected country is NOT stated there. Page: https://investyourtalentapplication.esteri.it/ (not read yet)."
+      }
+    ],
+    "last_verified": "2026-11-19",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-DE-TUM-WAIVER",
+    "name": "TUM tuition-fee waivers and scholarships for international students",
+    "provider": "Technical University of Munich",
+    "scope": "university",
+    "countries": [
+      "DE"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not collected."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "TUM says deadlines vary by type of aid. Not collected.",
+    "combinable": "not_stated",
+    "combinable_note": "",
+    "sources": [
+      {
+        "url": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers",
+        "retrieved": "2026-11-18",
+        "note": "Linked from TUM's tuition page and programme page; NOT read yet. A TUM faculty page says non-EU applicants can apply for waiver scholarships and exemptions and that deadlines differ by type of aid."
+      }
+    ],
+    "last_verified": "2026-11-18",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-DE-DAAD-MASTER-ALL",
+    "name": "DAAD Study Scholarships – Master Studies for All Academic Disciplines",
+    "provider": "German Academic Exchange Service (DAAD)",
+    "scope": "national",
+    "countries": [
+      "DE"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": true,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": 992,
+      "currency": "EUR",
+      "note": "The DAAD programme listing states EUR 992/month for funding beginning in 2027; re-check the current call and country-specific eligibility."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Deadline depends on country of origin and the call; use DAAD scholarship database and country-specific deadline. No universal deadline.",
+    "combinable": "not_stated",
+    "combinable_note": "No universal combination rule collected.",
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200",
+        "retrieved": "2026-11-21",
+        "note": "DAAD Study Scholarships – Master Studies for All Academic Disciplines; value and benefits for 2027 funding call."
+      }
+    ],
+    "last_verified": "2026-11-21",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-DE-DAAD-STEM",
+    "name": "DAAD Study Scholarships – STEM disciplines",
+    "provider": "German Academic Exchange Service (DAAD)",
+    "scope": "national",
+    "countries": [
+      "DE"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": true,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Not available in our database; check the current country-specific call."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Country- and call-specific; not available in our database.",
+    "combinable": "not_stated",
+    "combinable_note": "Check programme call.",
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742130",
+        "retrieved": "2026-11-21",
+        "note": "DAAD programme-specific STEM call; updated 2026-11-13. Current eligibility and funding details are call-specific."
+      }
+    ],
+    "last_verified": "2026-11-21",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-DE-DAAD-EPOS",
+    "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+    "provider": "German Academic Exchange Service (DAAD)",
+    "scope": "national",
+    "countries": [
+      "DE"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": 2,
+    "covers_tuition": null,
+    "monthly_stipend": {
+      "amount": 992,
+      "currency": "EUR",
+      "note": "DAAD EPOS listing states EUR 992/month for graduates; check current call."
+    },
+    "stipend_months": 12,
+    "deadline": null,
+    "deadline_note": "Each listed EPOS course has its own deadline; no universal deadline.",
+    "combinable": "not_stated",
+    "combinable_note": "Not available in our database.",
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database.pdf?daad=&detail=50076777&origin=&page=1&q=courses&status=&subjectGrps=",
+        "retrieved": "2026-11-21",
+        "note": "DAAD EPOS listing: listed postgraduate courses only, 12–42 months funding, at least two years professional experience, appropriate bachelor degree, academic and development motivation requirements."
+      }
+    ],
+    "last_verified": "2026-11-21",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-EMJM-FULL",
+    "name": "Erasmus Mundus Joint Masters scholarships",
+    "provider": "European Commission / Erasmus+",
+    "scope": "multi_country",
+    "countries": [
+      "DE"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": null,
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": true,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Official overview describes living allowance but does not set one universal amount; individual programme call applies."
+    },
+    "stipend_months": 24,
+    "deadline": null,
+    "deadline_note": "Usually October–January for programmes starting the following academic year; each consortium sets its own deadline.",
+    "combinable": "not_stated",
+    "combinable_note": "Check the individual consortium scholarship rules.",
+    "sources": [
+      {
+        "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+        "retrieved": "2026-11-21",
+        "note": "European Commission EMJM official overview: global applicants, multi-institution programme, scholarship covers participation costs and contributes to travel, visa and living allowance; 1–2 academic years."
+      }
+    ],
+    "last_verified": "2026-11-21",
+    "status": "needs_details"
+  },
+  {
+    "id": "SCH-DAAD-INREGION-IITD-2026",
+    "name": "DAAD In-Country/In-Region Scholarship at IIT Delhi (Master’s Studies)",
+    "provider": "DAAD",
+    "scope": "multi_country",
+    "countries": [
+      "IN"
+    ],
+    "applies_to_programmes": [],
+    "applies_to_all": false,
+    "eligible_nationalities": [
+      "BD",
+      "BT",
+      "NP",
+      "LK"
+    ],
+    "min_cgpa_4": null,
+    "min_work_experience_years": null,
+    "covers_tuition": true,
+    "monthly_stipend": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Monthly scholarship exists; exact amount not collected."
+    },
+    "stipend_months": 24,
+    "deadline": null,
+    "deadline_note": "Call-specific; 2026 call only. Check current call.",
+    "combinable": "not_stated",
+    "combinable_note": "Not stated.",
+    "sources": [
+      {
+        "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57757717",
+        "retrieved": "2026-11-21",
+        "note": "DAAD official award listing: graduates from Bangladesh, Bhutan, Nepal or Sri Lanka; scholarship for Master studies at IIT Delhi in MTech Atmospheric and Oceanic Science and Technology, up to 24 months. Not a German university scholarship."
+      }
+    ],
+    "last_verified": "2026-11-21",
+    "status": "needs_details"
+  }
+]

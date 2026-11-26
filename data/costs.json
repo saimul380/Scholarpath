@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-11-18",
+  "fx_to_eur": {
+    "EUR": 1.0,
+    "USD": null,
+    "CAD": null,
+    "AUD": null,
+    "NOK": null,
+    "DKK": null,
+    "BDT": null
+  },
+  "living_eur_per_month": {
+    "DE": 992,
+    "IT": 848.3208333333333
+  },
+  "living_notes": {
+    "DE": "992 EUR per month is the official minimum proof of funds for a German student visa (12 x 992 = 11,904 EUR for the first year). It is a visa minimum, not a typical or city-specific cost; Munich is usually more expensive.",
+    "IT": "848.32 EUR per month (10,179.85 EUR per year) is the official minimum proof of financial means for an Italian university-enrolment study visa for 2026/27 and 2027/28. It is a visa minimum, not a typical or city-specific cost."
+  },
+  "sources": [
+    {
+      "url": "https://nigeria.diplo.de/ng-en/2776104-2776104",
+      "retrieved": "2026-11-18",
+      "note": "German diplomatic mission page: university studies 992 EUR net per month; 12 x 992 = 11,904 EUR"
+    },
+    {
+      "url": "https://www.esteri.it/en/?p=46017",
+      "retrieved": "2026-11-18",
+      "note": "Italian Ministry of Foreign Affairs: 10,179.85 EUR per year for university-enrolment visas, academic years 2026-27 and 2027-28 (monthly figure = 10,179.85 / 12)"
+    }
+  ]
+}
