@@ -157,3 +157,20 @@ See [`docs/DEMO.md`](docs/DEMO.md) for a suggested walkthrough and [`docs/SUBMIS
 - `raw_docs/` is retained in a local project copy for rebuilding the document index, but is excluded from Git by `.gitignore`.
 - Install frontend dependencies with `npm ci`; `node_modules/` is generated locally.
 - Run tests and a frontend production build before submission.
+
+## Application Screenshots
+
+### Main Chat Interface
+![Main Chat Interface](/scholarpath/docs/screenshots/home.png)
+
+### University Recommendations
+![University Recommendations](/scholarpath/docs/screenshots/recommendations.png)
+
+### Additional University Recommendations
+![University Recommendations 2](/scholarpath/docs/screenshots/recommendations-2.png)
+
+### Scholarship Recommendations
+![Scholarship Recommendations](/scholarpath/docs/screenshots/scholarship-recommendations.png)
+
+### RAG Answers with Citations
+![RAG with Citations](/scholarpath/docs/screenshots/rag-sources.png)
